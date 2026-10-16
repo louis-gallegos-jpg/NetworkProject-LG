@@ -6,6 +6,10 @@ This repository contains a presentation detailing strategies for designing and i
 
 The document covers **architecture principles, security measures, redundancy planning, and scalability considerations** for modern corporate networks.
 
+## 📄 Cisco Lab PDF
+
+[View or download the Cisco lab PDF](ciscolab.pdf).
+
 ---
 
 ## 📂 Contents Summary
